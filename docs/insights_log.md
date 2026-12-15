@@ -1,0 +1,112 @@
+# Insight log
+
+Newest first. Month-end entries before the daily series began were replayed from the data as it stood on each date.
+
+- **2026-12-11** ZAL traded 38.4x its usual daily volume and moved +0.3%.
+- **2026-11-30** TPLL traded 67.5x its usual daily volume and moved +1.9%.
+- **2026-10-30** Over the last 5 trading days JATM rose 21.5% and MSOT fell 19.3%, the extremes among liquid stocks.
+- **2026-09-30** 2 liquid stocks closed at a 52-week high: NRL, POL.
+- **2026-08-31** Over the last 5 trading days FPJM rose 31.7% and MACFL fell 31.7%, the extremes among liquid stocks.
+- **2026-07-31** 46% of the 176 most liquid PSX stocks are above their 200-day average.
+- **2026-06-30** 5 liquid stocks closed at a 52-week high: DFSM, GRR, LSEVL, PSX, ZTL.
+- **2026-05-29** 2 liquid stocks closed at a 52-week high: POWER, TPLT.
+- **2026-04-30** 26% of the 139 most liquid PSX stocks are above their 200-day average.
+- **2026-03-31** DSL traded 17.7x its usual daily volume and moved +0.4%.
+- **2026-02-27** UNITY traded 14.9x its usual daily volume and moved -10.0%.
+- **2026-01-30** JVDC traded 18.8x its usual daily volume and moved +8.4%.
+- **2025-12-31** 77% of the 163 most liquid PSX stocks are above their 200-day average.
+- **2025-11-28** Over the last 5 trading days SSGC rose 18.2% and KOIL fell 37.4%, the extremes among liquid stocks.
+- **2025-10-31** Over the last 5 trading days QTECH rose 30.8% and GATM fell 22.9%, the extremes among liquid stocks.
+- **2025-09-30** 88% of the 169 most liquid PSX stocks are above their 200-day average.
+- **2025-08-29** 81% of the 162 most liquid PSX stocks are above their 200-day average.
+- **2025-07-31** Over the last 5 trading days SYS rose 15.2% and MACFL fell 27.9%, the extremes among liquid stocks.
+- **2025-06-30** 79% of the 130 most liquid PSX stocks are above their 200-day average.
+- **2025-05-30** 8 liquid stocks closed at a 52-week high: AKBL, DCL, DCR, DGKC, FLYNG, KSBP, MEBL, TGL.
+- **2025-04-30** Over the last 5 trading days AKBL rose 11.4% and PREMA fell 24.6%, the extremes among liquid stocks.
+- **2025-03-27** 6 liquid stocks closed at a 52-week high: AHCL, DCR, DGKC, GAL, GHNI, NPL.
+- **2025-02-28** AGP traded 22.0x its usual daily volume and moved +10.0%.
+- **2025-01-31** ENGROH traded 6.5x its usual daily volume and moved -0.5%.
+- **2024-12-31** Over the last 5 trading days CWSM rose 30.7% and FFC fell 8.2%, the extremes among liquid stocks.
+- **2024-11-29** Over the last 5 trading days BOP rose 36.3% and DSIL fell 15.6%, the extremes among liquid stocks.
+- **2024-10-31** TRG traded 8.3x its usual daily volume and moved +4.5%.
+- **2024-09-30** Over the last 5 trading days THCCL rose 31.6% and BILF fell 22.7%, the extremes among liquid stocks.
+- **2024-08-30** 66% of the 110 most liquid PSX stocks are above their 200-day average.
+- **2024-07-31** EFERT traded 10.4x its usual daily volume and moved +0.1%.
+- **2024-06-28** 3 liquid stocks closed at a 52-week high: FABL, PIOC, UNITY.
+- **2024-05-31** 14 liquid stocks closed at a 52-week high: DFML, FABL, FCCL, HMB, HUBC, INIL, ISL, LUCK and more.
+- **2024-04-30** OCTOPUS traded 19.2x its usual daily volume and moved -0.4%.
+- **2024-03-29** TOMCL traded 12.5x its usual daily volume and moved -1.5%.
+- **2024-02-29** 7 liquid stocks closed at a 52-week high: BAFL, CSAP, EFERT, MCB, MEBL, PIOC, UBL.
+- **2024-01-31** 80% of the 117 most liquid PSX stocks are above their 200-day average.
+- **2023-12-29** Over the last 5 trading days GWLC rose 15.6% and PTC fell 14.2%, the extremes among liquid stocks.
+- **2023-11-30** FFBL traded 20.6x its usual daily volume and moved +7.5%.
+- **2023-10-31** 80% of the 82 most liquid PSX stocks are above their 200-day average.
+- **2023-09-28** Over the last 5 trading days SAZEW rose 11.5% and HTL fell 8.8%, the extremes among liquid stocks.
+- **2023-08-31** Over the last 5 trading days HMB rose 9.7% and NCPL fell 20.4%, the extremes among liquid stocks.
+- **2023-07-31** 74% of the 76 most liquid PSX stocks are above their 200-day average.
+- **2023-06-27** BIPL traded 17.8x its usual daily volume and moved +7.5%.
+- **2023-05-31** Over the last 5 trading days PIOC rose 11.4% and SEARL fell 11.4%, the extremes among liquid stocks.
+- **2023-04-28** UBL traded 14.6x its usual daily volume and moved +5.8%.
+- **2023-03-31** BAHL traded 11.1x its usual daily volume and moved +3.8%.
+- **2023-02-28** Over the last 5 trading days MLCF rose 11.1% and PPL fell 12.5%, the extremes among liquid stocks.
+- **2023-01-31** Over the last 5 trading days HBL rose 14.3% and DGKC fell 4.7%, the extremes among liquid stocks.
+- **2022-12-30** Over the last 5 trading days PPL rose 18.6% and NCL fell 9.9%, the extremes among liquid stocks.
+- **2022-11-30** 2 liquid stocks closed at a 52-week high: POL, SYS.
+- **2022-10-31** Over the last 5 trading days FABL rose 10.9% and NCPL fell 16.6%, the extremes among liquid stocks.
+- **2022-09-30** 23% of the 78 most liquid PSX stocks are above their 200-day average.
+- **2022-08-31** BAHL traded 25.4x its usual daily volume and moved -2.3%.
+- **2022-07-29** BAFL traded 5.8x its usual daily volume and moved +7.4%.
+- **2022-06-30** 15% of the 79 most liquid PSX stocks are above their 200-day average.
+- **2022-05-31** PIBTL traded 16.1x its usual daily volume and moved +7.0%.
+- **2022-04-28** 2 liquid stocks closed at a 52-week high: LOTCHEM, MTL.
+- **2022-03-31** 3 liquid stocks closed at a 52-week high: EFERT, EPCL, FFC.
+- **2022-02-28** AGHA traded 6.5x its usual daily volume and moved +2.9%.
+- **2022-01-31** BAHL traded 8.3x its usual daily volume and moved +4.1%.
+- **2021-12-31** Over the last 5 trading days PRL rose 19.5% and FFL fell 3.9%, the extremes among liquid stocks.
+- **2021-11-30** 24% of the 98 most liquid PSX stocks are above their 200-day average.
+- **2021-10-29** 29% of the 100 most liquid PSX stocks are above their 200-day average.
+- **2021-09-30** Over the last 5 trading days STCL rose 6.4% and TPL fell 16.3%, the extremes among liquid stocks.
+- **2021-08-31** 2 liquid stocks closed at a 52-week high: EPCL, SYS.
+- **2021-07-30** 3 liquid stocks closed at a 52-week high: EFERT, MEBL, PREMA.
+- **2021-06-30** Over the last 5 trading days PACE rose 23.4% and HASCOL fell 18.4%, the extremes among liquid stocks.
+- **2021-05-31** 13 liquid stocks closed at a 52-week high: AKBL, CHCC, EFERT, FLYNG, GGGL, HMB, LOADS, LUCK and more.
+- **2021-04-30** PSX traded 4.6x its usual daily volume and moved +1.8%.
+- **2021-03-31** 59% of the 112 most liquid PSX stocks are above their 200-day average.
+- **2021-02-26** Over the last 5 trading days ECOP rose 13.0% and TOMCL fell 14.6%, the extremes among liquid stocks.
+- **2021-01-29** Over the last 5 trading days NETSOL rose 29.9% and WAVES fell 6.9%, the extremes among liquid stocks.
+- **2020-12-31** AGP traded 27.1x its usual daily volume and moved +0.2%.
+- **2020-11-30** Over the last 5 trading days TRG rose 30.5% and EFERT fell 8.7%, the extremes among liquid stocks.
+- **2020-10-29** Over the last 5 trading days TPL rose 17.9% and ILP fell 13.8%, the extremes among liquid stocks.
+- **2020-09-30** PSX traded 7.4x its usual daily volume and moved +4.4%.
+- **2020-08-31** 86% of the 110 most liquid PSX stocks are above their 200-day average.
+- **2020-07-30** 80% of the 97 most liquid PSX stocks are above their 200-day average.
+- **2020-06-30** SSGC traded 20.3x its usual daily volume and moved +4.9%.
+- **2020-05-29** MARI traded 15.4x its usual daily volume and moved -0.5%.
+- **2020-04-30** 4 liquid stocks closed at a 52-week high: 786, FEROZ, FFC, PIOC.
+- **2020-03-31** Over the last 5 trading days FFL rose 27.7% and HCAR fell 12.7%, the extremes among liquid stocks.
+- **2020-02-28** Over the last 5 trading days AKZO rose 13.8% and GGL fell 16.6%, the extremes among liquid stocks.
+- **2020-01-31** Over the last 5 trading days HASCOL rose 12.3% and FFL fell 7.2%, the extremes among liquid stocks.
+- **2019-12-31** 86% of the 94 most liquid PSX stocks are above their 200-day average.
+- **2019-11-29** 80% of the 71 most liquid PSX stocks are above their 200-day average.
+- **2019-10-31** Over the last 5 trading days CHCC rose 18.2% and NCL fell 11.1%, the extremes among liquid stocks.
+- **2019-09-30** 0% of the 53 most liquid PSX stocks are above their 200-day average.
+- **2019-08-30** FFC traded 5.6x its usual daily volume and moved -2.8%.
+- **2019-07-31** Over the last 5 trading days HCAR rose 6.5% and ASTL fell 19.8%, the extremes among liquid stocks.
+- **2019-06-28** FFBL traded 18.4x its usual daily volume and moved +1.1%.
+- **2019-05-30** NBP traded 12.1x its usual daily volume and moved +3.1%.
+- **2019-04-30** Over the last 5 trading days UNITY rose 18.8% and ASTL fell 10.2%, the extremes among liquid stocks.
+- **2019-03-29** Over the last 5 trading days MFL rose 17.7% and DFML fell 4.9%, the extremes among liquid stocks.
+- **2019-02-28** BAHL traded 10.2x its usual daily volume and moved -0.0%.
+- **2019-01-31** PSMC traded 14.5x its usual daily volume and moved +5.0%.
+- **2018-12-31** Over the last 5 trading days FML rose 15.4% and ATRL fell 14.9%, the extremes among liquid stocks.
+- **2018-11-30** 30% of the 82 most liquid PSX stocks are above their 200-day average.
+- **2018-10-31** STCL traded 12.8x its usual daily volume and moved +4.8%.
+- **2018-09-28** 1 liquid stocks closed at a 52-week high: AKBL.
+- **2018-08-31** ICL traded 9.7x its usual daily volume and moved +4.3%.
+- **2018-07-31** ASTL traded 12.2x its usual daily volume and moved +4.3%.
+- **2018-06-29** FATIMA traded 7.1x its usual daily volume and moved +1.4%.
+- **2018-05-31** FABL traded 13.0x its usual daily volume and moved +4.8%.
+- **2018-04-30** BOP traded 24.9x its usual daily volume and moved +7.5%.
+- **2018-03-30** Over the last 5 trading days SAZEW rose 27.3% and ESBL fell 9.3%, the extremes among liquid stocks.
+- **2018-02-28** CNERGY traded 11.0x its usual daily volume and moved +4.4%.
+- **2018-01-31** 1 liquid stocks closed at a 52-week high: BAHL.

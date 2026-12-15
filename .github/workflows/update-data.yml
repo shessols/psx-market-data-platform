@@ -50,6 +50,11 @@ jobs:
           python backtest/backtest.py --data data/psx_daily_adj.csv --stocks data/psx_stocks.csv
           python backtest/research_monthly.py --data data/psx_daily_adj.csv
 
+      - name: Daily insight
+        run: |
+          python insights/daily_insight.py --data data/psx_daily_adj.csv
+          python insights/insight_chart.py --data data/psx_daily_adj.csv
+
       - name: Daily movers post
         run: python publish/daily_movers.py --data data/psx_daily_adj.csv
 
@@ -60,7 +65,7 @@ jobs:
         run: |
           git config user.name "shessols"
           git config user.email "130287190+shessols@users.noreply.github.com"
-          git add dataset
+          git add dataset README.md docs/latest_insight.md docs/insights_log.md docs/insights_overview.png
           if git diff --cached --quiet; then
             echo "No new data today"
           else

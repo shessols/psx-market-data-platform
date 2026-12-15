@@ -8,6 +8,14 @@
 ![Update PSX data](https://github.com/shessols/psx-market-data-platform/actions/workflows/update-data.yml/badge.svg)
 ![CI](https://github.com/shessols/psx-market-data-platform/actions/workflows/ci.yml/badge.svg)
 
+<!-- INSIGHT:START -->
+> 💡 **Insight, 11 Dec 2026:** ZAL traded 38.4x its usual daily volume and moved +0.3%. Usual volume is the 60-day median. A volume spike shows interest, not direction.
+>
+> [Every insight since 2018](docs/insights_log.md)
+
+![Market, breadth and new highs since 2018](docs/insights_overview.png)
+<!-- INSIGHT:END -->
+
 ```mermaid
 flowchart LR
     A[PSX data portal] -->|Python, daily| B[(GitHub dataset<br/>Parquet by month)]
