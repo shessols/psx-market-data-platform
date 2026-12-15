@@ -23,7 +23,9 @@ flowchart LR
     S -->|COPY INTO| C[(Snowflake RAW)]
     C -->|dbt models + tests| D[(Snowflake MART)]
     D --> E[Power BI]
+    D -->|mart_daily_insight| I[Daily insight:<br/>README block + chart]
     B --> F[Research + backtests]
+    I --> G
     F --> G[Public site: movers,<br/>momentum list, reports]
     H{{GitHub Actions / Airflow}} -.schedules.-> A & F & G
 ```

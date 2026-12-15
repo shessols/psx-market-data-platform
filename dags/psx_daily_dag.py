@@ -1,7 +1,7 @@
 """Airflow DAG: the whole daily pipeline, after PSX closes.
 
 extract (Python) -> [upload to S3] -> load Snowflake -> dbt build (models + tests)
-    -> backtest, today's picks, daily movers post
+    -> backtest, today's picks, daily movers post, daily insight (README block + chart)
 
 Runs Mon-Fri at 18:00 Karachi time (PSX closes by 16:30 at the latest).
 Set PSX_PIPELINE_HOME to the folder that holds this project.
@@ -39,6 +39,11 @@ with DAG(
     backtest = step("run_backtest", "python backtest/backtest.py")
     picks = step("todays_picks", "python backtest/backtest.py --picks-only")
     post = step("daily_movers_post", "python publish/daily_movers.py")
+    # mart_daily_insight (dbt) holds the same breadth, new-high and volume-spike numbers in Snowflake;
+    # this task publishes the insight text and the overview chart from the adjusted prices.
+    insight = step("insight_publish",
+                   "python insights/daily_insight.py && python insights/insight_chart.py")
+    insight = step("daily_insight", "python insights/daily_insight.py && python insights/insight_chart.py")
 
     if MODE == "s3":
         upload = step("upload_s3", "python ingest/upload_s3.py")
@@ -46,4 +51,4 @@ with DAG(
     else:
         extract >> load
 
-    load >> dbt_build >> [backtest, picks, post]
+    load >> dbt_build >> [backtest, picks, post, insight]
