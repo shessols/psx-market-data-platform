@@ -130,7 +130,7 @@ def write(day, headline, note):
     readme = ROOT / "README.md"
     txt = readme.read_text()
     new = (f"{START}\n> 💡 {block.replace(chr(10) + chr(10), ' ')}\n>\n"
-           f"> [Every insight since 2018](docs/insights_log.md)\n\n"
+           f"> [Every insight since 2018](docs/insights_log.md) · [One-year view from ten years of history](docs/projections.md)\n\n"
            f"![Market, breadth and new highs since 2018](docs/insights_overview.png)\n{END}")
     if START in txt:
         txt = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: new, txt, flags=re.S)

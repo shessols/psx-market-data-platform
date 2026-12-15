@@ -11,7 +11,7 @@
 <!-- INSIGHT:START -->
 > 💡 **Insight, 11 Dec 2026:** ZAL traded 38.4x its usual daily volume and moved +0.3%. Usual volume is the 60-day median. A volume spike shows interest, not direction.
 >
-> [Every insight since 2018](docs/insights_log.md)
+> [Every insight since 2018](docs/insights_log.md) · [One-year view from ten years of history](docs/projections.md)
 
 ![Market, breadth and new highs since 2018](docs/insights_overview.png)
 <!-- INSIGHT:END -->
