@@ -4,6 +4,23 @@
 
 Data: split and bonus adjusted daily PSX prices, 679 symbols. Market = equal-weight index of liquid stocks (at least 100k shares and Rs 5m traded per day). Updated 15 Dec 2026, prices to 11 Dec 2026.
 
+## The projections to the end of 2027
+
+![12-month ranges for the market, PSX, POL, ENGROH, FCEPL and Meezan Islamic Fund](projections_all.png)
+
+Level 12 months from 11 Dec 2026, based on what the 12 months after any past day looked like:
+
+| | Today | Weak year (1 in 10) | Typical | Strong year (1 in 10) |
+|---|---|---|---|---|
+| Market (liquid-stock index) | 137 | 93 (-32%) | 149 (+9%) | 227 (+66%) |
+| PSX (exchange) | 42 | 24 (-43%) | 44 (+4%) | 92 (+119%) |
+| POL | 667 | 557 (-17%) | 755 (+13%) | 971 (+46%) |
+| ENGROH | 303 | 244 (-19%) | 326 (+8%) | 488 (+61%) |
+| FCEPL | 157 | 97 (-39%) | 161 (+2%) | 226 (+44%) |
+| Meezan Islamic Fund (NAV) | 160 | 109 (-32%) | 175 (+9%) | 266 (+66%) |
+
+**Meezan Islamic Fund:** only its published NAV (160.16 on 11 Dec 2026) and returns are available (-2.7% over 1 year, +119.7% over 3 years, +158.0% over 10 years, about 9.9% a year; source finhisaab.com, from MUFAP). With no daily history, its range borrows the market's, so read it as the market's range applied to the fund, not the fund's own record.
+
 ## 1. The market, next 12 months
 
 ![Range of outcomes for the liquid-stock index](projection_scenarios.png)
@@ -18,7 +35,7 @@ The index is about 21% below its January 2026 peak. The two big bear cycles sinc
 
 **Why no sharper call:** matching today's conditions to similar past days gave contradictory answers (breadth like today's: median -22% next year; a 15-30% drop from peak: median -2%; both together: +60% but only one episode). None of these is a signal. History does not say whether 2027 is a strong or weak year. In calendar terms, the four years that ended down (2018, 2019, 2021, 2022) were followed by a strong year twice and a weak year twice. See [market breadth](market_breadth.md) for the one lead that held up in direction.
 
-## 2. Four stocks against their own history
+## 2. Four stocks against their own history (bar view)
 
 ![12-month ranges for PSX, POL, ENGROH and FCEPL](watchlist_ranges.png)
 
