@@ -9,7 +9,7 @@
 ![CI](https://github.com/shessols/psx-market-data-platform/actions/workflows/ci.yml/badge.svg)
 
 <!-- INSIGHT:START -->
-> 💡 **Insight, 15 Dec 2026:** BAPL traded 76.2x its usual daily volume and moved -2.6%. Usual volume is the 60-day median. A volume spike shows interest, not direction.
+> 💡 **Insight, 16 Dec 2026:** CSIL traded 20.0x its usual daily volume and moved +7.8%. Usual volume is the 60-day median. A volume spike shows interest, not direction.
 >
 > [Every insight since 2018](docs/insights_log.md) · [One-year view from ten years of history](docs/projections.md)
 

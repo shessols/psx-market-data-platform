@@ -2,6 +2,7 @@
 
 Newest first. Month-end entries before the daily series began were replayed from the data as it stood on each date.
 
+- **2026-12-16** CSIL traded 20.0x its usual daily volume and moved +7.8%.
 - **2026-12-15** BAPL traded 76.2x its usual daily volume and moved -2.6%.
 - **2026-12-11** ZAL traded 38.4x its usual daily volume and moved +0.3%.
 - **2026-11-30** TPLL traded 67.5x its usual daily volume and moved +1.9%.
