@@ -1,6 +1,6 @@
 # Latest insight
 
-**Insight, 16 Dec 2026:** CSIL traded 20.0x its usual daily volume and moved +7.8%.
+**Insight, 16 Dec 2026:** CSIL traded 46.1x its usual daily volume and moved -1.4%.
 
 Usual volume is the 60-day median. A volume spike shows interest, not direction.
 
