@@ -1,7 +1,7 @@
 # Latest insight
 
-**Insight, 16 Dec 2026:** CSIL traded 46.1x its usual daily volume and moved -1.4%.
+**Insight, 17 Dec 2026:** Over the last 5 trading days DSIL rose 21.2% and FPRM fell 40.3%, the extremes among liquid stocks.
 
-Usual volume is the 60-day median. A volume spike shows interest, not direction.
+The median liquid stock moved -3.9%.
 
 _Facts from adjusted PSX prices, not advice. Updated with each data run._
