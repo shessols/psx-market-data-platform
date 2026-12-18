@@ -1,7 +1,7 @@
 # Latest insight
 
-**Insight, 17 Dec 2026:** Over the last 5 trading days DSIL rose 21.2% and FPRM fell 40.3%, the extremes among liquid stocks.
+**Insight, 18 Dec 2026:** 34% of the 136 most liquid PSX stocks are above their 200-day average.
 
-The median liquid stock moved -3.9%.
+Breadth, not the index level, is what separated strong from weak years in our 2016-2026 data: months above 60% averaged a 31.8% next-year return, months below 40% averaged 6.5% (see docs/market_breadth.md).
 
 _Facts from adjusted PSX prices, not advice. Updated with each data run._

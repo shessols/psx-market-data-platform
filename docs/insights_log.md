@@ -2,6 +2,7 @@
 
 Newest first. Month-end entries before the daily series began were replayed from the data as it stood on each date.
 
+- **2026-12-18** 34% of the 136 most liquid PSX stocks are above their 200-day average.
 - **2026-12-17** Over the last 5 trading days DSIL rose 21.2% and FPRM fell 40.3%, the extremes among liquid stocks.
 - **2026-12-16** CSIL traded 20.0x its usual daily volume and moved +7.8%.
 - **2026-12-15** BAPL traded 76.2x its usual daily volume and moved -2.6%.
