@@ -1,7 +1,7 @@
 # Latest insight
 
-**Insight, 21 Dec 2026:** Over the last 5 trading days DSIL rose 35.2% and UCAPM fell 26.9%, the extremes among liquid stocks.
+**Insight, 22 Dec 2026:** 30% of the 135 most liquid PSX stocks are above their 200-day average.
 
-The median liquid stock moved -4.7%.
+Breadth, not the index level, is what separated strong from weak years in our 2016-2026 data: months above 60% averaged a 31.8% next-year return, months below 40% averaged 6.5% (see docs/market_breadth.md).
 
 _Facts from adjusted PSX prices, not advice. Updated with each data run._
