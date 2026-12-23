@@ -1,7 +1,7 @@
 # Latest insight
 
-**Insight, 22 Dec 2026:** 30% of the 135 most liquid PSX stocks are above their 200-day average.
+**Insight, 23 Dec 2026:** 2 liquid stocks closed at a 52-week high: DSIL, POL.
 
-Breadth, not the index level, is what separated strong from weak years in our 2016-2026 data: months above 60% averaged a 31.8% next-year return, months below 40% averaged 6.5% (see docs/market_breadth.md).
+That is 1.4% of the 145 liquid stocks tracked.
 
 _Facts from adjusted PSX prices, not advice. Updated with each data run._
