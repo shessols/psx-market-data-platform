@@ -1,7 +1,7 @@
 # Latest insight
 
-**Insight, 23 Dec 2026:** 2 liquid stocks closed at a 52-week high: DSIL, POL.
+**Insight, 24 Dec 2026:** UNITY traded 11.5x its usual daily volume and moved +8.0%.
 
-That is 1.4% of the 145 liquid stocks tracked.
+Usual volume is the 60-day median. A volume spike shows interest, not direction.
 
 _Facts from adjusted PSX prices, not advice. Updated with each data run._

@@ -2,6 +2,7 @@
 
 Newest first. Month-end entries before the daily series began were replayed from the data as it stood on each date.
 
+- **2026-12-24** UNITY traded 11.5x its usual daily volume and moved +8.0%.
 - **2026-12-23** 2 liquid stocks closed at a 52-week high: DSIL, POL.
 - **2026-12-22** 30% of the 135 most liquid PSX stocks are above their 200-day average.
 - **2026-12-21** Over the last 5 trading days DSIL rose 35.2% and UCAPM fell 26.9%, the extremes among liquid stocks.
