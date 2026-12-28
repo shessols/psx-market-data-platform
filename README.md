@@ -9,7 +9,7 @@
 ![CI](https://github.com/shessols/psx-market-data-platform/actions/workflows/ci.yml/badge.svg)
 
 <!-- INSIGHT:START -->
-> 💡 **Insight, 24 Dec 2026:** UNITY traded 11.5x its usual daily volume and moved +8.0%. Usual volume is the 60-day median. A volume spike shows interest, not direction.
+> 💡 **Insight, 28 Dec 2026:** SELECT traded 7.7x its usual daily volume and moved +3.5%. Usual volume is the 60-day median. A volume spike shows interest, not direction.
 >
 > [Every insight since 2018](docs/insights_log.md) · [One-year view from ten years of history](docs/projections.md)
 

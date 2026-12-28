@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-25T19:41:09+00:00",
+  "last_updated_utc": "2026-12-28T23:32:22+00:00",
   "first_date": "2016-11-15",
-  "last_date": "2026-12-24",
-  "rows": 931667,
+  "last_date": "2026-12-28",
+  "rows": 932139,
   "symbols": 683,
   "failed_symbols": [],
   "source": "PSX Data Portal (dps.psx.com.pk) via the psxdata library",
