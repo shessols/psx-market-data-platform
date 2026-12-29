@@ -1,9 +1,9 @@
 {
-  "last_updated_utc": "2026-12-28T23:32:22+00:00",
+  "last_updated_utc": "2026-12-29T21:06:34+00:00",
   "first_date": "2016-11-15",
-  "last_date": "2026-12-28",
-  "rows": 932139,
-  "symbols": 683,
+  "last_date": "2026-12-29",
+  "rows": 932621,
+  "symbols": 686,
   "failed_symbols": [],
   "source": "PSX Data Portal (dps.psx.com.pk) via the psxdata library",
   "note": "Raw, unadjusted prices. Use ingest/adjust_prices.py for split/bonus adjustment."

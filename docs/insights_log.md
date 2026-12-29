@@ -2,6 +2,7 @@
 
 Newest first. Month-end entries before the daily series began were replayed from the data as it stood on each date.
 
+- **2026-12-29** Over the last 5 trading days BPL rose 22.6% and ZUMA fell 11.8%, the extremes among liquid stocks.
 - **2026-12-28** SELECT traded 7.7x its usual daily volume and moved +3.5%.
 - **2026-12-24** UNITY traded 11.5x its usual daily volume and moved +8.0%.
 - **2026-12-23** 2 liquid stocks closed at a 52-week high: DSIL, POL.

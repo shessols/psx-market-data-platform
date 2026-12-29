@@ -1,7 +1,7 @@
 # Latest insight
 
-**Insight, 28 Dec 2026:** SELECT traded 7.7x its usual daily volume and moved +3.5%.
+**Insight, 29 Dec 2026:** Over the last 5 trading days BPL rose 22.6% and ZUMA fell 11.8%, the extremes among liquid stocks.
 
-Usual volume is the 60-day median. A volume spike shows interest, not direction.
+The median liquid stock moved -0.3%.
 
 _Facts from adjusted PSX prices, not advice. Updated with each data run._

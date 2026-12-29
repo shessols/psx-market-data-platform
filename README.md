@@ -9,7 +9,7 @@
 ![CI](https://github.com/shessols/psx-market-data-platform/actions/workflows/ci.yml/badge.svg)
 
 <!-- INSIGHT:START -->
-> 💡 **Insight, 28 Dec 2026:** SELECT traded 7.7x its usual daily volume and moved +3.5%. Usual volume is the 60-day median. A volume spike shows interest, not direction.
+> 💡 **Insight, 29 Dec 2026:** Over the last 5 trading days BPL rose 22.6% and ZUMA fell 11.8%, the extremes among liquid stocks. The median liquid stock moved -0.3%.
 >
 > [Every insight since 2018](docs/insights_log.md) · [One-year view from ten years of history](docs/projections.md)
 
