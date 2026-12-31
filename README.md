@@ -9,7 +9,7 @@
 ![CI](https://github.com/shessols/psx-market-data-platform/actions/workflows/ci.yml/badge.svg)
 
 <!-- INSIGHT:START -->
-> 💡 **Insight, 29 Dec 2026:** Over the last 5 trading days BPL rose 22.6% and ZUMA fell 11.8%, the extremes among liquid stocks. The median liquid stock moved -0.3%.
+> 💡 **Insight, 30 Dec 2026:** 29% of the 135 most liquid PSX stocks are above their 200-day average. Breadth, not the index level, is what separated strong from weak years in our 2016-2026 data: months above 60% averaged a 31.8% next-year return, months below 40% averaged 6.5% (see docs/market_breadth.md).
 >
 > [Every insight since 2018](docs/insights_log.md) · [One-year view from ten years of history](docs/projections.md)
 
