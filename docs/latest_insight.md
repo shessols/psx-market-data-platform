@@ -1,7 +1,7 @@
 # Latest insight
 
-**Insight, 30 Dec 2026:** 29% of the 135 most liquid PSX stocks are above their 200-day average.
+**Insight, 31 Dec 2026:** SAIF traded 28.7x its usual daily volume and moved -5.1%.
 
-Breadth, not the index level, is what separated strong from weak years in our 2016-2026 data: months above 60% averaged a 31.8% next-year return, months below 40% averaged 6.5% (see docs/market_breadth.md).
+Usual volume is the 60-day median. A volume spike shows interest, not direction.
 
 _Facts from adjusted PSX prices, not advice. Updated with each data run._
