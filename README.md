@@ -9,7 +9,7 @@
 ![CI](https://github.com/shessols/psx-market-data-platform/actions/workflows/ci.yml/badge.svg)
 
 <!-- INSIGHT:START -->
-> 💡 **Insight, 31 Dec 2026:** SAIF traded 28.7x its usual daily volume and moved -5.1%. Usual volume is the 60-day median. A volume spike shows interest, not direction.
+> 💡 **Insight, 01 Jan 2027:** ZAL traded 12.5x its usual daily volume and moved +1.4%. Usual volume is the 60-day median. A volume spike shows interest, not direction.
 >
 > [Every insight since 2018](docs/insights_log.md) · [One-year view from ten years of history](docs/projections.md)
 

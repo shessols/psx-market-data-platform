@@ -2,6 +2,7 @@
 
 Newest first. Month-end entries before the daily series began were replayed from the data as it stood on each date.
 
+- **2027-01-01** ZAL traded 12.5x its usual daily volume and moved +1.4%.
 - **2026-12-31** SAIF traded 28.7x its usual daily volume and moved -5.1%.
 - **2026-12-30** 29% of the 135 most liquid PSX stocks are above their 200-day average.
 - **2026-12-29** Over the last 5 trading days BPL rose 22.6% and ZUMA fell 11.8%, the extremes among liquid stocks.

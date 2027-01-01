@@ -1,6 +1,6 @@
 # Latest insight
 
-**Insight, 31 Dec 2026:** SAIF traded 28.7x its usual daily volume and moved -5.1%.
+**Insight, 01 Jan 2027:** ZAL traded 12.5x its usual daily volume and moved +1.4%.
 
 Usual volume is the 60-day median. A volume spike shows interest, not direction.
 
